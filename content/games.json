@@ -1,0 +1,102 @@
+{
+  "lamplatch": {
+    "name": "Lamp & Latch",
+    "origin": "https://lamplatch.sunimori.com",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "sourceProject": "GuardRogueGame2",
+    "bundleId": "com.sunimori.lamplatch",
+    "productId": "com.sunimori.lamplatch.fullwatch",
+    "accent": "#e6b879",
+    "copy": {
+      "de": {
+        "name": "Lamp & Latch",
+        "genre": "Ein düsteres Märchen voller Rätsel",
+        "summary": "Jemand klopft am Glockenturm. Hebe die Lampe, deute die Hinweise und entscheide, wen du einlässt. Ein vertrautes Gesicht gehört nicht immer zu einem vertrauten Menschen.",
+        "purchase": "Die ersten drei Nächte und die tägliche Tür sind kostenlos. Ein Kauf öffnet die Nächte 4–12, Tiefen 1–5 und die Hütte des Torwächters. Keine Werbung und keine käuflichen Stärkevorteile.",
+        "reset": "Öffne vom Hauptmenü aus die Einstellungen und setze den Fortschritt zurück, um Profil und Einstellungen, die gespeicherte Wache sowie eine unvollendete tägliche Tür zurückzusetzen. Der Kaufstatus der Vollversion bleibt erhalten. Das Zurücksetzen storniert den Kauf nicht."
+      },
+      "en": {
+        "name": "Lamp & Latch",
+        "genre": "A dark-fairytale deduction game",
+        "summary": "Someone is knocking at the bell keep. Lift your lamp, read the clues and decide whom to let inside. Familiar faces do not always belong to familiar people.",
+        "purchase": "The first three nights and the Daily Door are free. One purchase opens nights 4–12, depths 1–5 and the gatekeeper’s lodge. No ads or paid power boosts.",
+        "reset": "From the main menu, open Settings → Reset progress to reset your profile and settings, the saved watch and any unfinished Daily Door. Your full-game purchase status is kept; resetting progress does not cancel the purchase."
+      },
+      "es": {
+        "name": "Lamp & Latch",
+        "genre": "Deducción en un cuento oscuro",
+        "summary": "Alguien llama a la puerta del campanario. Alza la lámpara, interpreta las pistas y decide a quién dejar entrar. Un rostro conocido no siempre pertenece a alguien que conoces.",
+        "purchase": "Las tres primeras noches y la puerta diaria son gratis. Una compra abre las noches 4–12, las profundidades 1–5 y la cabaña del guardián. Sin anuncios ni mejoras de poder de pago.",
+        "reset": "Desde el menú principal, abre los ajustes y reinicia el progreso para restablecer el perfil y los ajustes, la guardia guardada y cualquier puerta diaria sin terminar. El estado de compra del juego completo se conserva. Reiniciar el progreso no cancela la compra."
+      },
+      "fr": {
+        "name": "Lamp & Latch",
+        "genre": "Un jeu de déduction dans un conte sombre",
+        "summary": "Quelqu’un frappe à la porte du clocher. Levez votre lampe, observez les indices et décidez qui laisser entrer. Un visage familier n’appartient pas toujours à une personne connue.",
+        "purchase": "Les trois premières nuits et la porte quotidienne sont gratuites. Un achat ouvre les nuits 4 à 12, les profondeurs 1 à 5 et la loge du gardien. Sans publicité ni bonus de puissance payants.",
+        "reset": "Depuis le menu principal, ouvrez les réglages et réinitialisez la progression pour remettre à zéro le profil et les réglages, la garde sauvegardée et toute porte quotidienne inachevée. L’état de l’achat du jeu complet est conservé. Réinitialiser la progression n’annule pas l’achat."
+      },
+      "it": {
+        "name": "Lamp & Latch",
+        "genre": "Deduzione in una fiaba oscura",
+        "summary": "Qualcuno bussa alla porta del campanile. Solleva la lampada, interpreta gli indizi e decidi chi far entrare. Un volto familiare non appartiene sempre a una persona che conosci.",
+        "purchase": "Le prime tre notti e la porta giornaliera sono gratuite. Un acquisto apre le notti 4–12, le profondità 1–5 e la dimora del guardiano. Niente pubblicità o potenziamenti a pagamento.",
+        "reset": "Dal menu principale, apri le impostazioni e azzera i progressi per reimpostare profilo e impostazioni, la veglia salvata e qualsiasi porta giornaliera incompleta. Lo stato d’acquisto del gioco completo viene mantenuto. Azzerare i progressi non annulla l’acquisto."
+      },
+      "ja": {
+        "name": "Lamp & Latch",
+        "genre": "暗いおとぎ話の推理ゲーム",
+        "summary": "鐘楼の扉を誰かが叩いている。ランプを掲げ、手がかりを読み取り、誰を中に入れるか決めよう。見覚えのある顔が、知っている人のものとは限らない。",
+        "purchase": "最初の三夜と毎日の扉は無料。一度の購入で第四〜十二夜、深度1〜5、門番の小屋が解放されます。広告や能力強化の販売はありません。",
+        "reset": "メインメニューから設定を開き、進行状況のリセットを選ぶと、プロフィールと設定、保存した夜の見張り、未完了の毎日の扉がリセットされます。完全版の購入状況は保持されます。進行状況をリセットしても購入は取り消されません。"
+      },
+      "ko": {
+        "name": "Lamp & Latch",
+        "genre": "어두운 동화 속 추리 게임",
+        "summary": "누군가 종탑의 문을 두드립니다. 등불을 들고 단서를 살펴 누구를 안으로 들일지 결정하세요. 익숙한 얼굴이라고 언제나 아는 사람인 것은 아닙니다.",
+        "purchase": "첫 세 밤과 매일의 문은 무료입니다. 한 번 구매하면 넷째부터 열두째 밤, 깊이 1–5, 문지기의 오두막이 열립니다. 광고나 능력치 판매는 없습니다.",
+        "reset": "주 메뉴에서 설정을 열고 진행 상황 초기화를 선택하면 프로필과 설정, 저장된 야간 근무, 끝내지 않은 매일의 문이 초기화됩니다. 정식 버전 구매 상태는 유지됩니다. 진행 상황을 초기화해도 구매가 취소되지는 않습니다."
+      },
+      "pt-BR": {
+        "name": "Lamp & Latch",
+        "genre": "Um jogo de dedução em um conto sombrio",
+        "summary": "Alguém bate à porta da torre do sino. Erga a lanterna, interprete as pistas e decida quem pode entrar. Um rosto familiar nem sempre pertence a alguém que você conhece.",
+        "purchase": "As três primeiras noites e a porta diária são grátis. Uma compra abre as noites 4–12, as profundidades 1–5 e a cabana do guardião. Sem anúncios ou bônus de poder pagos.",
+        "reset": "No menu principal, abra as configurações e redefina o progresso para reiniciar o perfil e as configurações, a vigília salva e qualquer porta diária inacabada. O estado da compra do jogo completo é mantido. Redefinir o progresso não cancela a compra."
+      },
+      "ru": {
+        "name": "Lamp & Latch",
+        "genre": "Детективная игра в мире мрачной сказки",
+        "summary": "Кто-то стучит в дверь колокольни. Поднимите фонарь, изучите улики и решите, кого впустить. Знакомое лицо не всегда принадлежит знакомому человеку.",
+        "purchase": "Первые три ночи и ежедневная дверь бесплатны. Одна покупка открывает ночи 4–12, глубины 1–5 и домик привратника. Без рекламы и платного усиления.",
+        "reset": "Откройте настройки из главного меню и сбросьте прогресс, чтобы обнулить профиль и настройки, сохранённую вахту и незавершённую ежедневную дверь. Состояние покупки полной версии сохраняется. Сброс прогресса не отменяет покупку."
+      },
+      "zh-Hans": {
+        "name": "灯下无影",
+        "genre": "暗黑童话推理",
+        "summary": "有人在钟楼外叩门。提灯查看线索，决定让谁进来。熟悉的面孔，未必属于你熟悉的人。",
+        "purchase": "前三夜与每日之门免费。一次购买解锁第四至十二夜、深度一至五和门房小屋。没有广告，不卖数值。",
+        "reset": "从主菜单进入“设置 → 重置进度”，可以重置档案和设置、保存的守夜以及未完成的每日之门；完整版购买状态会保留。重置进度不会取消购买。"
+      },
+      "zh-Hant": {
+        "name": "燈下無影",
+        "genre": "暗黑童話推理",
+        "summary": "有人在鐘樓外叩門。提燈查看線索，決定讓誰進來。熟悉的面孔，未必屬於你熟悉的人。",
+        "purchase": "前三夜與每日之門免費。一次購買解鎖第四至十二夜、深度一至五和門房小屋。沒有廣告，不販售數值加成。",
+        "reset": "從主選單進入「設定 → 重置進度」，可以重置檔案和設定、儲存的守夜以及未完成的每日之門；完整版購買狀態會保留。重置進度不會取消購買。"
+      }
+    }
+  }
+}
