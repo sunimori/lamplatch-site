@@ -24,79 +24,456 @@
         "name": "Lamp & Latch",
         "genre": "Ein düsteres Märchen voller Rätsel",
         "summary": "Jemand klopft am Glockenturm. Hebe die Lampe, deute die Hinweise und entscheide, wen du einlässt. Ein vertrautes Gesicht gehört nicht immer zu einem vertrauten Menschen.",
-        "purchase": "Die ersten drei Nächte und die tägliche Tür sind kostenlos. Ein Kauf öffnet die Nächte 4–12, Tiefen 1–5 und die Hütte des Torwächters. Keine Werbung und keine käuflichen Stärkevorteile.",
-        "reset": "Öffne vom Hauptmenü aus die Einstellungen und setze den Fortschritt zurück, um Profil und Einstellungen, die gespeicherte Wache sowie eine unvollendete tägliche Tür zurückzusetzen. Der Kaufstatus der Vollversion bleibt erhalten. Das Zurücksetzen storniert den Kauf nicht."
+        "purchase": "Die ersten drei Kampagnennächte und das tägliche Rätsel sind kostenlos. Ein einmaliger In-App-Kauf schaltet die Nächte 4–12, den Zugang zu den Schwierigkeitsstufen 1–5 und die Torwächterhütte frei; höhere Stufen werden weiterhin durch Spielfortschritt geöffnet. Keine Abos und keine Käufe von Öl, Hinweisen oder Spielwährung.",
+        "reset": "Öffne vom Hauptmenü aus die Einstellungen und setze den Fortschritt zurück, um Profil und Einstellungen, die gespeicherte Wache sowie eine unvollendete tägliche Tür zurückzusetzen. Der Kaufstatus der Vollversion bleibt erhalten. Das Zurücksetzen storniert den Kauf nicht.",
+        "tagline": "Wem öffnest du die Tür?",
+        "intro": "Du hütest die Tür eines Glockenturms – zwölf lange Nächte. Jeder Besucher trägt ein vertrautes Gesicht, doch nicht jeder ist ein Mensch.",
+        "features": [
+          {
+            "title": "Prüfe jedes Zeichen",
+            "text": "Schatten und Atem, die Kerze, Klopfzeichen, Antworten und Papiere. Eine Lampe und ein kleiner Papierhund helfen dir, Widersprüche zu entdecken."
+          },
+          {
+            "title": "Öl und Zeit sind knapp",
+            "text": "Du kannst nicht alles prüfen. Wähle, was du untersuchst, bevor du entscheidest."
+          },
+          {
+            "title": "Der Morgen zeigt die Folgen",
+            "text": "Einlassen, bis zum Morgengrauen festhalten oder die Tür verschließen. Vertrauen, verlorenes Wissen und die Risse in der Glocke prägen die nächsten Nächte."
+          },
+          {
+            "title": "Zwölf Nächte, acht Enden",
+            "text": "Eine düstere Märchenwelt in gemalter Tuscheoptik, verknüpfte Dorfbewohner und neu zusammengestellte Begegnungen."
+          }
+        ],
+        "facts": [
+          "Keine Werbung",
+          "12 Nächte",
+          "8 Enden",
+          "Tägliches Rätsel gratis"
+        ],
+        "shotCaptions": [
+          "Jedes Klopfen hat ein vertrautes Gesicht",
+          "Behalte alle Dorfbewohner im Blick",
+          "Am Morgen siehst du die Folgen",
+          "Plane die Wache jeder Nacht"
+        ]
       },
       "en": {
         "name": "Lamp & Latch",
         "genre": "A dark-fairytale deduction game",
         "summary": "Someone is knocking at the bell keep. Lift your lamp, read the clues and decide whom to let inside. Familiar faces do not always belong to familiar people.",
-        "purchase": "The first three nights and the Daily Door are free. One purchase opens nights 4–12, depths 1–5 and the gatekeeper’s lodge. No ads or paid power boosts.",
-        "reset": "From the main menu, open Settings → Reset progress to reset your profile and settings, the saved watch and any unfinished Daily Door. Your full-game purchase status is kept; resetting progress does not cancel the purchase."
+        "purchase": "The first three campaign nights and every daily challenge are free. One non-consumable in-app purchase unlocks nights 4–12, access to depths 1–5 and the gatekeeper's lodge; higher depths still open through normal progression. No subscriptions, and no oil, hints or game currency sold for money.",
+        "reset": "From the main menu, open Settings → Reset progress to reset your profile and settings, the saved watch and any unfinished Daily Door. Your full-game purchase status is kept; resetting progress does not cancel the purchase.",
+        "tagline": "Who will you let inside?",
+        "intro": "You keep the door of a bell tower through twelve long nights. Everyone who knocks has a familiar face — not everyone is human.",
+        "features": [
+          {
+            "title": "Read every clue",
+            "text": "Check shadows, breath, candlelight, knocks, answers and papers. A lamp and a little paper dog help you find what does not fit."
+          },
+          {
+            "title": "Oil and time run short",
+            "text": "You cannot check everything. Choose what to examine before you decide."
+          },
+          {
+            "title": "Morning keeps the score",
+            "text": "Let a visitor in, hold them until dawn, or shut the door. Trust, secrets learned by the shadows and cracks in the bell shape the nights ahead."
+          },
+          {
+            "title": "Twelve nights, eight endings",
+            "text": "A dark fairy tale with an ink-painted look, interconnected villagers and varied encounters on each watch."
+          }
+        ],
+        "facts": [
+          "No ads",
+          "12 nights",
+          "8 endings",
+          "Free daily challenge"
+        ],
+        "shotCaptions": [
+          "Every knock wears a familiar face",
+          "Keep track of every villager",
+          "Dawn reveals the consequences",
+          "Plan each night's watch"
+        ]
       },
       "es": {
         "name": "Lamp & Latch",
         "genre": "Deducción en un cuento oscuro",
         "summary": "Alguien llama a la puerta del campanario. Alza la lámpara, interpreta las pistas y decide a quién dejar entrar. Un rostro conocido no siempre pertenece a alguien que conoces.",
-        "purchase": "Las tres primeras noches y la puerta diaria son gratis. Una compra abre las noches 4–12, las profundidades 1–5 y la cabaña del guardián. Sin anuncios ni mejoras de poder de pago.",
-        "reset": "Desde el menú principal, abre los ajustes y reinicia el progreso para restablecer el perfil y los ajustes, la guardia guardada y cualquier puerta diaria sin terminar. El estado de compra del juego completo se conserva. Reiniciar el progreso no cancela la compra."
+        "purchase": "Las tres primeras noches de la campaña y el desafío diario son gratuitos. Una única compra integrada no consumible desbloquea las noches 4–12, el acceso a las dificultades 1–5 y la cabaña del guardián; las dificultades superiores se abren al progresar en el juego. Sin suscripciones ni venta de aceite, pistas o moneda del juego.",
+        "reset": "Desde el menú principal, abre los ajustes y reinicia el progreso para restablecer el perfil y los ajustes, la guardia guardada y cualquier puerta diaria sin terminar. El estado de compra del juego completo se conserva. Reiniciar el progreso no cancela la compra.",
+        "tagline": "¿A quién abrirás la puerta?",
+        "intro": "Custodias la puerta de un campanario durante doce largas noches. Todos los que llaman tienen un rostro conocido, pero no todos son humanos.",
+        "features": [
+          {
+            "title": "Observa cada pista",
+            "text": "Sombras, aliento y la vela; golpes, respuestas y documentos. Una lámpara y un pequeño perro de papel te ayudan a encontrar lo que no encaja."
+          },
+          {
+            "title": "Aceite y tiempo limitados",
+            "text": "No puedes comprobarlo todo. Elige qué examinar antes de decidir."
+          },
+          {
+            "title": "La mañana trae consecuencias",
+            "text": "Deja entrar, retén hasta el amanecer o cierra la puerta. La confianza, los secretos de las sombras y las grietas de la campana cambian las noches siguientes."
+          },
+          {
+            "title": "Doce noches, ocho finales",
+            "text": "Un cuento oscuro con estética de tinta pintada, aldeanos con historias entrelazadas y encuentros variados en cada partida."
+          }
+        ],
+        "facts": [
+          "Sin anuncios",
+          "12 noches",
+          "8 finales",
+          "Desafío diario gratis"
+        ],
+        "shotCaptions": [
+          "Cada visitante, un rostro conocido",
+          "Sigue la pista a cada aldeano",
+          "El amanecer revela las consecuencias",
+          "Prepara la guardia de cada noche"
+        ]
       },
       "fr": {
         "name": "Lamp & Latch",
         "genre": "Un jeu de déduction dans un conte sombre",
         "summary": "Quelqu’un frappe à la porte du clocher. Levez votre lampe, observez les indices et décidez qui laisser entrer. Un visage familier n’appartient pas toujours à une personne connue.",
-        "purchase": "Les trois premières nuits et la porte quotidienne sont gratuites. Un achat ouvre les nuits 4 à 12, les profondeurs 1 à 5 et la loge du gardien. Sans publicité ni bonus de puissance payants.",
-        "reset": "Depuis le menu principal, ouvrez les réglages et réinitialisez la progression pour remettre à zéro le profil et les réglages, la garde sauvegardée et toute porte quotidienne inachevée. L’état de l’achat du jeu complet est conservé. Réinitialiser la progression n’annule pas l’achat."
+        "purchase": "Les trois premières nuits de la campagne et le défi quotidien sont gratuits. Un achat intégré unique et non consommable déverrouille les nuits 4 à 12, l'accès aux difficultés 1 à 5 et la loge du gardien ; les difficultés supérieures restent liées à la progression. Aucun abonnement, ni vente d'huile, d'indices ou de monnaie de jeu.",
+        "reset": "Depuis le menu principal, ouvrez les réglages et réinitialisez la progression pour remettre à zéro le profil et les réglages, la garde sauvegardée et toute porte quotidienne inachevée. L’état de l’achat du jeu complet est conservé. Réinitialiser la progression n’annule pas l’achat.",
+        "tagline": "Qui laisseras-tu entrer ?",
+        "intro": "Tu gardes la porte d'un clocher pendant douze longues nuits. Chaque visiteur a un visage familier. Tous ne sont pas humains.",
+        "features": [
+          {
+            "title": "Observe chaque indice",
+            "text": "Ombres, souffle et flamme ; coups frappés, réponses et papiers. Une lampe et un petit chien de papier t'aident à repérer les incohérences."
+          },
+          {
+            "title": "L'huile et le temps sont comptés",
+            "text": "Impossible de tout vérifier. Choisis quoi examiner avant de décider."
+          },
+          {
+            "title": "Le matin révèle tout",
+            "text": "Laisse entrer, retiens jusqu'à l'aube ou ferme la porte. La confiance, les secrets appris par les ombres et les fissures de la cloche influencent les nuits suivantes."
+          },
+          {
+            "title": "Douze nuits, huit fins",
+            "text": "Un conte sombre aux illustrations à l'encre, des villageois aux histoires liées et des rencontres variées à chaque partie."
+          }
+        ],
+        "facts": [
+          "Aucune publicité",
+          "12 nuits",
+          "8 fins",
+          "Énigme quotidienne gratuite"
+        ],
+        "shotCaptions": [
+          "Chaque visiteur a un visage familier",
+          "Suis le sort de chaque villageois",
+          "L'aube révèle les conséquences",
+          "Prépare la garde de chaque nuit"
+        ]
       },
       "it": {
         "name": "Lamp & Latch",
         "genre": "Deduzione in una fiaba oscura",
         "summary": "Qualcuno bussa alla porta del campanile. Solleva la lampada, interpreta gli indizi e decidi chi far entrare. Un volto familiare non appartiene sempre a una persona che conosci.",
-        "purchase": "Le prime tre notti e la porta giornaliera sono gratuite. Un acquisto apre le notti 4–12, le profondità 1–5 e la dimora del guardiano. Niente pubblicità o potenziamenti a pagamento.",
-        "reset": "Dal menu principale, apri le impostazioni e azzera i progressi per reimpostare profilo e impostazioni, la veglia salvata e qualsiasi porta giornaliera incompleta. Lo stato d’acquisto del gioco completo viene mantenuto. Azzerare i progressi non annulla l’acquisto."
+        "purchase": "Le prime tre notti della campagna e la sfida quotidiana sono gratuite. Un solo acquisto in-app non consumabile sblocca le notti 4–12, l'accesso alle difficoltà 1–5 e la casetta del guardiano; le difficoltà superiori si aprono comunque avanzando nel gioco. Niente abbonamenti e nessuna vendita di olio, suggerimenti o valuta di gioco.",
+        "reset": "Dal menu principale, apri le impostazioni e azzera i progressi per reimpostare profilo e impostazioni, la veglia salvata e qualsiasi porta giornaliera incompleta. Lo stato d’acquisto del gioco completo viene mantenuto. Azzerare i progressi non annulla l’acquisto.",
+        "tagline": "A chi aprirai la porta?",
+        "intro": "Sorvegli la porta di un campanile per dodici lunghe notti. Chiunque bussi ha un volto familiare, ma non tutti sono umani.",
+        "features": [
+          {
+            "title": "Osserva ogni indizio",
+            "text": "Ombre, respiro e fiamma; colpi alla porta, risposte e documenti. Una lampada e un piccolo cane di carta ti aiutano a trovare ciò che non torna."
+          },
+          {
+            "title": "Olio e tempo limitati",
+            "text": "Non puoi verificare tutto. Scegli cosa esaminare prima di decidere."
+          },
+          {
+            "title": "Il mattino rivela tutto",
+            "text": "Fai entrare, trattieni fino all'alba o chiudi la porta. La fiducia, i segreti appresi dalle ombre e le crepe nella campana cambiano le notti successive."
+          },
+          {
+            "title": "Dodici notti, otto finali",
+            "text": "Una fiaba oscura dipinta a inchiostro, abitanti con storie intrecciate e incontri diversi a ogni partita."
+          }
+        ],
+        "facts": [
+          "Nessuna pubblicità",
+          "12 notti",
+          "8 finali",
+          "Sfida quotidiana gratuita"
+        ],
+        "shotCaptions": [
+          "Ogni visitatore ha un volto noto",
+          "Segui il destino di ogni abitante",
+          "L'alba rivela le conseguenze",
+          "Prepara la veglia di ogni notte"
+        ]
       },
       "ja": {
         "name": "Lamp & Latch",
         "genre": "暗いおとぎ話の推理ゲーム",
         "summary": "鐘楼の扉を誰かが叩いている。ランプを掲げ、手がかりを読み取り、誰を中に入れるか決めよう。見覚えのある顔が、知っている人のものとは限らない。",
-        "purchase": "最初の三夜と毎日の扉は無料。一度の購入で第四〜十二夜、深度1〜5、門番の小屋が解放されます。広告や能力強化の販売はありません。",
-        "reset": "メインメニューから設定を開き、進行状況のリセットを選ぶと、プロフィールと設定、保存した夜の見張り、未完了の毎日の扉がリセットされます。完全版の購入状況は保持されます。進行状況をリセットしても購入は取り消されません。"
+        "purchase": "物語の最初の三夜と毎日の課題は無料です。買い切りのアプリ内課金で、第四〜第十二夜、難易度1〜5への挑戦、門番小屋が利用可能になります。上位の難易度は購入後もゲームの進行に応じて開放されます。定期購入はなく、油・ヒント・ゲーム内通貨の販売もありません。",
+        "reset": "メインメニューから設定を開き、進行状況のリセットを選ぶと、プロフィールと設定、保存した夜の見張り、未完了の毎日の扉がリセットされます。完全版の購入状況は保持されます。進行状況をリセットしても購入は取り消されません。",
+        "tagline": "その顔を、信じますか。",
+        "intro": "あなたは鐘楼の門番。十二の長い夜、扉を叩くのは見覚えのある顔ばかり。けれど、そのすべてが人間とは限りません。",
+        "features": [
+          {
+            "title": "手がかりを見抜く",
+            "text": "影、白い息、ろうそくの揺れ、戸を叩く合図、返答、書類。ランプと小さな紙の犬を頼りに、わずかな矛盾を見つけましょう。"
+          },
+          {
+            "title": "油も時間も限られる",
+            "text": "すべてを調べることはできません。何を確かめるかを選んでから決断を。"
+          },
+          {
+            "title": "結果は朝に明らかに",
+            "text": "中へ通すか、夜明けまで留め置くか、扉を閉ざすか。村人の信頼、影に知られた秘密、鐘のひびが次の夜を変えていきます。"
+          },
+          {
+            "title": "十二夜、八つの結末",
+            "text": "インクで描かれたような暗いおとぎ話。つながりを持つ村人たちと、遊ぶたびに変わる出会い。"
+          }
+        ],
+        "facts": [
+          "広告なし",
+          "全十二夜",
+          "八つの結末",
+          "毎日の推理課題は無料"
+        ],
+        "shotCaptions": [
+          "扉を叩くのは見覚えのある顔",
+          "村人一人ひとりの行方を追う",
+          "夜明けに結果が明らかになる",
+          "毎夜の見張りに備える"
+        ]
       },
       "ko": {
         "name": "Lamp & Latch",
         "genre": "어두운 동화 속 추리 게임",
         "summary": "누군가 종탑의 문을 두드립니다. 등불을 들고 단서를 살펴 누구를 안으로 들일지 결정하세요. 익숙한 얼굴이라고 언제나 아는 사람인 것은 아닙니다.",
-        "purchase": "첫 세 밤과 매일의 문은 무료입니다. 한 번 구매하면 넷째부터 열두째 밤, 깊이 1–5, 문지기의 오두막이 열립니다. 광고나 능력치 판매는 없습니다.",
-        "reset": "주 메뉴에서 설정을 열고 진행 상황 초기화를 선택하면 프로필과 설정, 저장된 야간 근무, 끝내지 않은 매일의 문이 초기화됩니다. 정식 버전 구매 상태는 유지됩니다. 진행 상황을 초기화해도 구매가 취소되지는 않습니다."
+        "purchase": "이야기의 첫 세 밤과 매일의 도전은 무료입니다. 비소모성 앱 내 구매 한 번으로 4~12번째 밤, 난이도 1~5에 도전할 자격, 문지기 오두막을 이용할 수 있습니다. 상위 난이도는 구매 후에도 게임 진행에 따라 열립니다. 구독이 없으며 기름, 힌트, 게임 내 화폐를 판매하지 않습니다.",
+        "reset": "주 메뉴에서 설정을 열고 진행 상황 초기화를 선택하면 프로필과 설정, 저장된 야간 근무, 끝내지 않은 매일의 문이 초기화됩니다. 정식 버전 구매 상태는 유지됩니다. 진행 상황을 초기화해도 구매가 취소되지는 않습니다.",
+        "tagline": "익숙한 얼굴을 믿을 수 있나요?",
+        "intro": "당신은 열두 번의 긴 밤 동안 종탑의 문을 지키는 문지기입니다. 문을 두드리는 사람은 모두 낯익은 얼굴이지만, 모두가 인간은 아닙니다.",
+        "features": [
+          {
+            "title": "모든 단서를 살피세요",
+            "text": "그림자와 입김, 촛불의 움직임, 두드리는 신호, 대답과 서류. 등불과 작은 종이 개가 모순을 찾도록 도와줍니다."
+          },
+          {
+            "title": "기름과 시간은 한정",
+            "text": "모든 것을 확인할 수는 없습니다. 무엇을 살필지 고른 뒤 결정하세요."
+          },
+          {
+            "title": "아침이 결과를 드러냅니다",
+            "text": "들여보낼지, 새벽까지 붙잡아 둘지, 문을 닫을지. 마을 사람들의 신뢰, 그림자가 알아낸 비밀, 종의 균열이 다음 밤을 바꿉니다."
+          },
+          {
+            "title": "열두 밤, 여덟 가지 결말",
+            "text": "잉크로 그린 듯한 어두운 동화, 서로 얽힌 마을 사람들, 매번 달라지는 만남."
+          }
+        ],
+        "facts": [
+          "광고 없음",
+          "열두 밤",
+          "여덟 가지 결말",
+          "매일 무료 추리 도전"
+        ],
+        "shotCaptions": [
+          "문을 두드리는 낯익은 얼굴",
+          "마을 사람들의 행방을 기록하세요",
+          "새벽이 되면 결과가 드러납니다",
+          "매일 밤의 근무를 준비하세요"
+        ]
       },
       "pt-BR": {
         "name": "Lamp & Latch",
         "genre": "Um jogo de dedução em um conto sombrio",
         "summary": "Alguém bate à porta da torre do sino. Erga a lanterna, interprete as pistas e decida quem pode entrar. Um rosto familiar nem sempre pertence a alguém que você conhece.",
-        "purchase": "As três primeiras noites e a porta diária são grátis. Uma compra abre as noites 4–12, as profundidades 1–5 e a cabana do guardião. Sem anúncios ou bônus de poder pagos.",
-        "reset": "No menu principal, abra as configurações e redefina o progresso para reiniciar o perfil e as configurações, a vigília salva e qualquer porta diária inacabada. O estado da compra do jogo completo é mantido. Redefinir o progresso não cancela a compra."
+        "purchase": "As três primeiras noites da campanha e o desafio diário são gratuitos. Uma única compra não consumível no app libera as noites 4–12, o acesso às dificuldades 1–5 e a cabana do guardião; as dificuldades mais altas continuam sendo abertas pelo progresso no jogo. Sem assinaturas e sem venda de óleo, dicas ou moeda do jogo.",
+        "reset": "No menu principal, abra as configurações e redefina o progresso para reiniciar o perfil e as configurações, a vigília salva e qualquer porta diária inacabada. O estado da compra do jogo completo é mantido. Redefinir o progresso não cancela a compra.",
+        "tagline": "Para quem você abre a porta?",
+        "intro": "Você guarda a porta de uma torre de sino durante doze longas noites. Todos que batem têm um rosto conhecido. Nem todos são humanos.",
+        "features": [
+          {
+            "title": "Observe cada pista",
+            "text": "Sombras, respiração e a chama da vela; batidas, respostas e documentos. Uma lamparina e um pequeno cão de papel ajudam a achar o que não combina."
+          },
+          {
+            "title": "Óleo e tempo limitados",
+            "text": "Não dá para verificar tudo. Escolha o que examinar antes de decidir."
+          },
+          {
+            "title": "A manhã revela tudo",
+            "text": "Deixe entrar, retenha até o amanhecer ou feche a porta. A confiança, os segredos das sombras e as rachaduras no sino mudam as próximas noites."
+          },
+          {
+            "title": "Doze noites, oito finais",
+            "text": "Um conto sombrio com visual de pintura a tinta, moradores com histórias interligadas e encontros variados a cada partida."
+          }
+        ],
+        "facts": [
+          "Sem anúncios",
+          "12 noites",
+          "8 finais",
+          "Desafio diário grátis"
+        ],
+        "shotCaptions": [
+          "Cada visitante, um rosto conhecido",
+          "Acompanhe o destino dos moradores",
+          "O amanhecer revela as consequências",
+          "Prepare a vigília de cada noite"
+        ]
       },
       "ru": {
         "name": "Lamp & Latch",
         "genre": "Детективная игра в мире мрачной сказки",
         "summary": "Кто-то стучит в дверь колокольни. Поднимите фонарь, изучите улики и решите, кого впустить. Знакомое лицо не всегда принадлежит знакомому человеку.",
-        "purchase": "Первые три ночи и ежедневная дверь бесплатны. Одна покупка открывает ночи 4–12, глубины 1–5 и домик привратника. Без рекламы и платного усиления.",
-        "reset": "Откройте настройки из главного меню и сбросьте прогресс, чтобы обнулить профиль и настройки, сохранённую вахту и незавершённую ежедневную дверь. Состояние покупки полной версии сохраняется. Сброс прогресса не отменяет покупку."
+        "purchase": "Первые три ночи кампании и ежедневная загадка бесплатны. Одна разовая встроенная покупка открывает ночи 4–12, доступ к уровням сложности 1–5 и домику привратника; более высокие уровни по-прежнему открываются по мере прохождения. Никаких подписок и продажи масла, подсказок или игровой валюты.",
+        "reset": "Откройте настройки из главного меню и сбросьте прогресс, чтобы обнулить профиль и настройки, сохранённую вахту и незавершённую ежедневную дверь. Состояние покупки полной версии сохраняется. Сброс прогресса не отменяет покупку.",
+        "tagline": "Кому ты откроешь дверь?",
+        "intro": "Ты охраняешь дверь колокольни двенадцать долгих ночей. Каждый, кто стучится, носит знакомое лицо. Но не каждый из них человек.",
+        "features": [
+          {
+            "title": "Замечай каждую улику",
+            "text": "Тени, дыхание и пламя свечи; условный стук, ответы и бумаги. Лампа и маленькая бумажная собака помогут заметить несоответствия."
+          },
+          {
+            "title": "Масло и время на исходе",
+            "text": "Проверить всё невозможно. Выбирай, что изучить, прежде чем решать."
+          },
+          {
+            "title": "Утро покажет последствия",
+            "text": "Впусти гостя, задержи до рассвета или закрой дверь. Доверие жителей, секреты теней и трещины в колоколе меняют следующие ночи."
+          },
+          {
+            "title": "12 ночей, 8 концовок",
+            "text": "Мрачная сказка в стиле рисунка тушью, связанные судьбы жителей и разные встречи в каждом прохождении."
+          }
+        ],
+        "facts": [
+          "Без рекламы",
+          "12 ночей",
+          "8 концовок",
+          "Бесплатная ежедневная загадка"
+        ],
+        "shotCaptions": [
+          "За каждым стуком — знакомое лицо",
+          "Следи за судьбой каждого жителя",
+          "Рассвет покажет последствия",
+          "Готовься к каждой ночной вахте"
+        ]
       },
       "zh-Hans": {
         "name": "灯下无影",
         "genre": "暗黑童话推理",
         "summary": "有人在钟楼外叩门。提灯查看线索，决定让谁进来。熟悉的面孔，未必属于你熟悉的人。",
-        "purchase": "前三夜与每日之门免费。一次购买解锁第四至十二夜、深度一至五和门房小屋。没有广告，不卖数值。",
-        "reset": "从主菜单进入“设置 → 重置进度”，可以重置档案和设置、保存的守夜以及未完成的每日之门；完整版购买状态会保留。重置进度不会取消购买。"
+        "purchase": "前 3 夜和每天的「今夜的门」免费。一次非消耗型应用内购买可解锁第 4–12 夜、夜深 1–5 的挑战资格和门房小屋；更高夜深仍需按正常进度逐档开启。没有订阅，不售卖灯油、提示或游戏货币。",
+        "reset": "从主菜单进入“设置 → 重置进度”，可以重置档案和设置、保存的守夜以及未完成的每日之门；完整版购买状态会保留。重置进度不会取消购买。",
+        "tagline": "十二夜门房推理，辨认熟悉面孔后的影子",
+        "intro": "你是钟楼的门房。十二个长夜里，叩门的人都长着熟悉的脸——可他们未必都是人。",
+        "features": [
+          {
+            "title": "看影听声，查验凭证",
+            "text": "看灯下的影子、呼出的白雾、窗台的烛火，听叩门的暗号，查问答和凭证。一盏灯、一只纸狗，帮你找出不对劲的地方。"
+          },
+          {
+            "title": "灯油和时间都有数",
+            "text": "不可能把每个人都查个遍。先想好查什么，再做决定。"
+          },
+          {
+            "title": "后果在黎明揭晓",
+            "text": "放行、留到天亮，还是闭门？村民的信任、影子学去的秘密、钟上的裂纹，会改变接下来的夜晚。"
+          },
+          {
+            "title": "十二夜，八个结局",
+            "text": "墨绘风格的暗黑童话，彼此有牵绊的村民，每局变化的来客。"
+          }
+        ],
+        "facts": [
+          "没有广告",
+          "十二夜",
+          "八个结局",
+          "每日推理免费"
+        ],
+        "shotCaptions": [
+          "每次叩门，都是熟悉的脸",
+          "记下每位村民的去向",
+          "黎明揭晓昨夜的后果",
+          "为每一夜的守门做准备"
+        ]
       },
       "zh-Hant": {
         "name": "燈下無影",
         "genre": "暗黑童話推理",
         "summary": "有人在鐘樓外叩門。提燈查看線索，決定讓誰進來。熟悉的面孔，未必屬於你熟悉的人。",
-        "purchase": "前三夜與每日之門免費。一次購買解鎖第四至十二夜、深度一至五和門房小屋。沒有廣告，不販售數值加成。",
-        "reset": "從主選單進入「設定 → 重置進度」，可以重置檔案和設定、儲存的守夜以及未完成的每日之門；完整版購買狀態會保留。重置進度不會取消購買。"
+        "purchase": "前 3 夜和每天的「今夜的門」免費。一次非消耗型 App 內購買可解鎖第 4–12 夜、夜深 1–5 的挑戰資格和門房小屋；更高夜深仍須按正常進度逐級開啟。沒有訂閱，不販售燈油、提示或遊戲貨幣。",
+        "reset": "從主選單進入「設定 → 重置進度」，可以重置檔案和設定、儲存的守夜以及未完成的每日之門；完整版購買狀態會保留。重置進度不會取消購買。",
+        "tagline": "十二夜門房推理，辨認熟悉面孔後的影子",
+        "intro": "你是鐘樓的門房。十二個長夜裡，叩門的人都長著熟悉的臉——可他們未必都是人。",
+        "features": [
+          {
+            "title": "看影聽聲，查驗憑證",
+            "text": "看燈下的影子、呼出的白霧、窗台的燭火，聽叩門的暗號，查問答和憑證。一盞燈、一隻紙狗，幫你找出不對勁的地方。"
+          },
+          {
+            "title": "燈油和時間都有數",
+            "text": "不可能把每個人都查個遍。先想好查什麼，再做決定。"
+          },
+          {
+            "title": "後果在黎明揭曉",
+            "text": "放行、留到天亮，還是閉門？村民的信任、影子學去的秘密、鐘上的裂紋，會改變接下來的夜晚。"
+          },
+          {
+            "title": "十二夜，八個結局",
+            "text": "墨繪風格的黑暗童話，彼此有牽絆的村民，每局變化的來客。"
+          }
+        ],
+        "facts": [
+          "沒有廣告",
+          "十二夜",
+          "八個結局",
+          "每日推理免費"
+        ],
+        "shotCaptions": [
+          "每次叩門，都是熟悉的臉",
+          "記下每位村民的去向",
+          "黎明揭曉昨夜的後果",
+          "為每一夜的守門做準備"
+        ]
       }
-    }
+    },
+    "store": "https://apps.apple.com/app/id6819733922",
+    "bg": "#0f1115",
+    "version": "20261203",
+    "shots": [
+      {
+        "file": "1.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "2.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "3.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "4.webp",
+        "w": 720,
+        "h": 1565
+      }
+    ]
   }
 }
